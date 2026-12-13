@@ -4,6 +4,8 @@
 
 A small, portable Windows program for keeping track of a collection of retro computers, consoles and games.
 
+<p align="center"><img src="https://stridertr.github.io/ClassicGeekSoftware/retro-tracker.jpg" alt="Retro Tracker screenshot"></p>
+
 ## Download
 
 **[Get the latest release](https://github.com/StriderTR/RetroTracker/releases/latest)**
